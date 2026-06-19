@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Sreenidhi G</h1>
 <h3 align="center">
-Software Engineer | Full-Stack Developer | AI/ML Enthusiast
+Software Engineer | Backend Developer | AI/ML 
 </h3>
 
 <p align="center">
