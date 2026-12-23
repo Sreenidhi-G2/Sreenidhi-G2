@@ -79,7 +79,7 @@ Built a Layer 7 load balancer implementing Least Connections and Consistent Hash
 - Integrated Prometheus and Grafana for observability.
 - Benchmarked throughput of approximately 12K requests per second.
 
-**🔗 Short Ninja — URL Shortener**
+** Short Ninja — URL Shortener**
 
 *Go | Fiber | MongoDB | AWS EC2*
 
